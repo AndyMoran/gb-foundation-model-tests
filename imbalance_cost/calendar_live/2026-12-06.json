@@ -1,0 +1,64 @@
+{
+ "target_day": "2026-12-06",
+ "mode": "issued",
+ "configuration": "chronos2_A (weather study E5, arm A: calendar + weather)",
+ "issue_time_utc": "2026-12-05 09:30:00+00:00",
+ "input_cut_utc": "2026-12-05 08:30:00+00:00",
+ "issue_deadline_uk": "2026-12-06 00:00:00+00:00",
+ "run_started_utc": "2026-12-05T11:45:01+00:00",
+ "written_utc": "2026-12-05T11:45:18+00:00",
+ "demand_sha256": "627276951a2bbf64244f568166839a9109faf69469f07a6ecd0e1ea3f443fe40",
+ "prospective_record": "prospective/forecasts/days/2026-12-06.json",
+ "prospective_record_sha256": "59a3032330ef2d7c8881d7fe3a0d2901f439bfc4a1cf067e9873e06a3f6f15eb",
+ "last_input_halfhour_start_utc": "2026-12-05 08:00:00+00:00",
+ "context_fills_utc": [],
+ "weather_inputs": "weather_study/inputs/2026-12-06.csv",
+ "weather_inputs_sha256": "60d1e56c567ca748bd880aca89f5f622fb181f3908b3cf8dd4a8fe8b2daf5264",
+ "weather_inputs_commit": "af5a434bf1b62cd93b7692ea641343cd1b13774a",
+ "calendar_days_flagged": {
+  "bank_holiday": false,
+  "christmas": false
+ },
+ "settings": {
+  "context_length": 2688,
+  "cross_learning": false,
+  "limit_prediction_length": false,
+  "batch_size": 64,
+  "device_map": "cpu",
+  "quantile_levels": [
+   0.5
+  ]
+ },
+ "model": {
+  "repo": "amazon/chronos-2",
+  "revision": "29ec3766d36d6f73f0696f85560a422f50e8498c",
+  "weights_sha256": "ddcda3c7508bf2528087723e98a20707cc04b7f370ae275a9fd88078ddba4f42"
+ },
+ "calendar_terms": [
+  "dow_tue",
+  "dow_wed",
+  "dow_thu",
+  "dow_fri",
+  "dow_sat",
+  "dow_sun",
+  "bank_holiday",
+  "christmas"
+ ],
+ "weather_terms": [
+  "t2m",
+  "wind",
+  "solar"
+ ],
+ "code_sha256": {
+  "weather/calendar_live.py": "161c44340bcebf1f3bdb0c34606dd9a23d8818fb8eaf5a2642ebc68a27eaeeb5",
+  "weather/calendar_study.py": "4cbd45d34a52f613c82be2bbfb4d705a48e9406d6e795c14a9732eb0088ab0bc",
+  "weather/models_weather.py": "a2af2fcf5ec29426a8131fb9732e4d24a80b45de0731f1106b413c08dbb15e95",
+  "weather/run_weather.py": "7acc283c573f579dedf2e44a41e0504d8163d15aa4163e2c2cbace0f6c9c40a7",
+  "code/common.py": "a8d33f3ebfad4bedce614f6e35e41fddb188757f337e7c2bc27860659018c9e4",
+  "code/inputs.py": "17f067bb496adadbcf0b0f452fcfc82979330a5d063db3c511c4ae92360cf16b",
+  "code/models.py": "14bedcda350e0ea44eaa80a77840e43a79a2e1a014dce73eb799cd89b6a61416"
+ },
+ "script_sha256": "161c44340bcebf1f3bdb0c34606dd9a23d8818fb8eaf5a2642ebc68a27eaeeb5",
+ "attribution": "Contains BMRS data \u00a9 Elexon Limited copyright and database right. Contains modified Copernicus Climate Change Service information (ERA5) and modified Copernicus/ECMWF data (open-data forecasts).",
+ "forecasts_sha256": "6ad1b11a38e5544989455b050225b1f1f6eabcd2aa7208ee96f1197232d05a4e"
+}
