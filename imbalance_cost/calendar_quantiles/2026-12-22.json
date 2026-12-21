@@ -1,0 +1,102 @@
+{
+ "target_day": "2026-12-22",
+ "mode": "issued",
+ "configuration": "chronos2_A (weather study E5, arm A), quantile grid",
+ "quantile_levels": [
+  0.01,
+  0.05,
+  0.1,
+  0.15,
+  0.2,
+  0.25,
+  0.3,
+  0.35,
+  0.4,
+  0.45,
+  0.5,
+  0.55,
+  0.6,
+  0.65,
+  0.7,
+  0.75,
+  0.8,
+  0.85,
+  0.9,
+  0.95,
+  0.99
+ ],
+ "native_quantiles": [
+  0.01,
+  0.05,
+  0.1,
+  0.15,
+  0.2,
+  0.25,
+  0.3,
+  0.35,
+  0.4,
+  0.45,
+  0.5,
+  0.55,
+  0.6,
+  0.65,
+  0.7,
+  0.75,
+  0.8,
+  0.85,
+  0.9,
+  0.95,
+  0.99
+ ],
+ "median_check": {
+  "passed": true,
+  "max_abs_diff_mw": 0.0
+ },
+ "quantile_crossing": {
+  "halfhours_with_crossing": 0,
+  "largest_crossing_mw": 0.0
+ },
+ "issue_deadline_uk": "2026-12-22 00:00:00+00:00",
+ "run_started_utc": "2026-12-21T12:15:01+00:00",
+ "written_utc": "2026-12-21T12:15:10+00:00",
+ "demand_sha256": "eec8a16ba177c061d8924918084179b530c7d5d40b465b8e64a049df0cb5dda4",
+ "prospective_record": "prospective/forecasts/days/2026-12-22.json",
+ "prospective_record_sha256": "666838753bfea41df106490f4ba9c4b1db39fe3528134c66eb7a6e74bdafb2f1",
+ "last_input_halfhour_start_utc": "2026-12-21 08:00:00+00:00",
+ "context_fills_utc": [],
+ "weather_inputs": "weather_study/inputs/2026-12-22.csv",
+ "weather_inputs_sha256": "2f81cbdb5271fcdbf856cdfc1d40ef43279b3e1ae2f2ea59ea18841b387ff774",
+ "weather_inputs_commit": "45ae38d3adc78d5ecc6fbc284656c0211e637d90",
+ "calendar_days_flagged": {
+  "bank_holiday": false,
+  "christmas": false
+ },
+ "median_record": "imbalance_cost/calendar_live/2026-12-22.json",
+ "median_mode": "issued",
+ "median_forecasts_sha256": "f1af1a924df7c5d7b651075aa018ddc963e020a2f713673e945db3d5d765f86d",
+ "settings_except_levels": {
+  "context_length": 2688,
+  "cross_learning": false,
+  "limit_prediction_length": false,
+  "batch_size": 64,
+  "device_map": "cpu"
+ },
+ "model": {
+  "repo": "amazon/chronos-2",
+  "revision": "29ec3766d36d6f73f0696f85560a422f50e8498c",
+  "weights_sha256": "ddcda3c7508bf2528087723e98a20707cc04b7f370ae275a9fd88078ddba4f42"
+ },
+ "code_sha256": {
+  "weather/calendar_live.py": "161c44340bcebf1f3bdb0c34606dd9a23d8818fb8eaf5a2642ebc68a27eaeeb5",
+  "weather/calendar_study.py": "4cbd45d34a52f613c82be2bbfb4d705a48e9406d6e795c14a9732eb0088ab0bc",
+  "weather/models_weather.py": "a2af2fcf5ec29426a8131fb9732e4d24a80b45de0731f1106b413c08dbb15e95",
+  "weather/run_weather.py": "7acc283c573f579dedf2e44a41e0504d8163d15aa4163e2c2cbace0f6c9c40a7",
+  "code/common.py": "a8d33f3ebfad4bedce614f6e35e41fddb188757f337e7c2bc27860659018c9e4",
+  "code/inputs.py": "17f067bb496adadbcf0b0f452fcfc82979330a5d063db3c511c4ae92360cf16b",
+  "code/models.py": "14bedcda350e0ea44eaa80a77840e43a79a2e1a014dce73eb799cd89b6a61416",
+  "weather/calendar_quantiles.py": "44048b494e7a764ad113021a9c344fd053a46389a61426b19ce7ae56317732ad"
+ },
+ "script_sha256": "44048b494e7a764ad113021a9c344fd053a46389a61426b19ce7ae56317732ad",
+ "attribution": "Contains BMRS data \u00a9 Elexon Limited copyright and database right. Contains modified Copernicus Climate Change Service information (ERA5) and modified Copernicus/ECMWF data (open-data forecasts).",
+ "quantiles_sha256": "54c1ee250897c19a22921e29d1518354373d30f623f697f9ca498538e8b5c3c3"
+}
